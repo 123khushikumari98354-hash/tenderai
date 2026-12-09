@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <rect width="40" height="40" rx="10" fill="url(#tenderai_grad)" />
+  <path d="M12 13H28V16.5H21.75V28H18.25V16.5H12V13Z" fill="white" />
+  <circle cx="28" cy="26" r="3.5" fill="#22D3EE" />
+  <defs>
+    <linearGradient id="tenderai_grad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A1628" />
+      <stop offset="1" stop-color="#2563EB" />
+    </linearGradient>
+  </defs>
+</svg>

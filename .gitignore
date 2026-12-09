@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/venv/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+.env.local
+server/.env
+client/.env
+client/.env.local
+
+# Databases & local uploads
+*.db
+*.sqlite
+*.sqlite3
+server/instance/
+server/uploads/vault/*
+server/uploads/analysis/*
+!server/uploads/vault/.gitkeep
+!server/uploads/analysis/.gitkeep
+
+# Build outputs
+client/dist/
+client/build/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
